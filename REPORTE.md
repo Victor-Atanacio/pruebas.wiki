@@ -12,4 +12,11 @@ Un vez que se creo el archivo para poder escribir en el tenemos que dar clic a l
 
 Después para guardar los cambios primero tenemos que usar la tecla **ESC** después escribir **_:wq_**
 
+![image](https://github.com/user-attachments/assets/34b21e5f-2caf-4f1e-b336-97f2c6b2f297)
+
+Para mostrar el contenido de el archivo de vemos usar el siguiente comando **_java NombreDelArchivo.java_**
+![image](https://github.com/user-attachments/assets/ca793b07-2c9d-4c52-a990-110fa521aeb4)
+
+
+
 
