@@ -76,6 +76,7 @@ Este comando lo que a hace es que iniciemos sesión en nuestro GITHUP y se nos s
 
 **git push origin mai**
 
+![image](https://github.com/user-attachments/assets/b20822ec-e66c-468a-b4a4-2edd33a80909)
 
 
 
