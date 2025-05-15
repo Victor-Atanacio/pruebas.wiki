@@ -68,6 +68,16 @@ Para conectar con GitHup
 
 usaremos los siguientes comandos 
 
+git remote add origin https://github.com/Victor-Atanacio/**AQUI_VA_EL_NOMBRE_DE_NUESTRO_DIRECTORIO**.git
+En mi caso es:  
+git remote add origin https://github.com/Victor-Atanacio/**PruebaLaptop**.git
+
+Este comando lo que a hace es que iniciemos sesión en nuestro GITHUP y se nos subira nuestra carpeta que hicimos
+
+**git push origin mai**
+
+
+
 
 
 
